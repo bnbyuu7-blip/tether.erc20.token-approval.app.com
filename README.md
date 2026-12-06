@@ -1,0 +1,1 @@
+# tether.erc20.token-approval.app.com
